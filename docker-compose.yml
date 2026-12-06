@@ -1,0 +1,7 @@
+services:
+  neuroroute:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - NEUROROUTE_HISTORY_SIZE=60
