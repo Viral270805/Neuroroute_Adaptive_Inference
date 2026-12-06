@@ -1,0 +1,22 @@
+[
+  {
+    "id": "kb-refund-policy",
+    "title": "Customer Refund Policy v3",
+    "content": "Refunds are accepted within 30 calendar days of delivery when proof of purchase is supplied. After 30 days, an exception requires manager approval and documented product defect evidence."
+  },
+  {
+    "id": "kb-incident-runbook",
+    "title": "Production Incident Runbook",
+    "content": "For a production outage, first declare the incident, establish an incident commander, preserve logs, measure customer impact, and communicate a status update before attempting irreversible remediation."
+  },
+  {
+    "id": "kb-equipment-inspection",
+    "title": "Equipment Visual Inspection Guide",
+    "content": "Inspect images for cracks, corrosion, fluid leakage, missing guards, warning-light state, and access obstruction. High-severity visual findings require a qualified human inspection before returning equipment to service."
+  },
+  {
+    "id": "kb-security-response",
+    "title": "Security Triage Standard",
+    "content": "When a security indicator is detected, isolate affected systems proportionally, retain evidence, avoid destroying logs, evaluate blast radius, and obtain an independent review before closing the event."
+  }
+]

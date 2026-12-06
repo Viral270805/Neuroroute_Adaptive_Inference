@@ -1,0 +1,1305 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__01.jpg",
+      "features": {
+        "hash": "1100010011000100110001001110000011100100110100001101000010011000",
+        "mean_rgb": [
+          148.86,
+          143.6,
+          147.39
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__02.jpg",
+      "features": {
+        "hash": "0001011101101111011001100010111100111111001111110011111101111011",
+        "mean_rgb": [
+          91.82,
+          85.92,
+          76.91
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__03.jpg",
+      "features": {
+        "hash": "1100000010100000100100000011000100011001001100010010100100001101",
+        "mean_rgb": [
+          93.43,
+          89.41,
+          83.79
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__04.jpg",
+      "features": {
+        "hash": "1100110010101110010101100110111001011000100110011001100110101000",
+        "mean_rgb": [
+          98.41,
+          87.8,
+          81.67
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__05.jpg",
+      "features": {
+        "hash": "0001101101011011010010110100101101001001010010110100100101001001",
+        "mean_rgb": [
+          148.98,
+          121.21,
+          110.81
+        ],
+        "aspect_ratio": 3.14754
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__06.jpg",
+      "features": {
+        "hash": "0001111000001110100000000100110000000010000100110000100000100110",
+        "mean_rgb": [
+          87.38,
+          85.23,
+          83.6
+        ],
+        "aspect_ratio": 0.66667
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__07.jpg",
+      "features": {
+        "hash": "0100110111100101000100110100101100011001100110011110000101110111",
+        "mean_rgb": [
+          129.89,
+          116.36,
+          89.38
+        ],
+        "aspect_ratio": 1.37339
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__08.jpg",
+      "features": {
+        "hash": "0011000000110001001000110000011110011001100100111100001011000110",
+        "mean_rgb": [
+          131.1,
+          119.73,
+          115.57
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__09.jpg",
+      "features": {
+        "hash": "0111101111110011111011100111110001100110101101011011000011101010",
+        "mean_rgb": [
+          31.69,
+          33.96,
+          25.33
+        ],
+        "aspect_ratio": 0.68279
+      }
+    },
+    {
+      "label": "cardboard packaging",
+      "file": "images/industrial_machinery/cardboard_packaging__10.jpg",
+      "features": {
+        "hash": "0011101100110001001101110001111010011100110110011100100110001100",
+        "mean_rgb": [
+          116.21,
+          112.51,
+          108.26
+        ],
+        "aspect_ratio": 1.32597
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__01.jpg",
+      "features": {
+        "hash": "1010100110001010100011001000101010001010000011001100100111011101",
+        "mean_rgb": [
+          121.98,
+          122.04,
+          111.95
+        ],
+        "aspect_ratio": 2.1968
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__02.jpg",
+      "features": {
+        "hash": "0010001000110010110011011101111011010110011010010110110000001110",
+        "mean_rgb": [
+          109.71,
+          109.0,
+          99.66
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__03.jpg",
+      "features": {
+        "hash": "0101111100111001100000001110110001100100001101011001001110110000",
+        "mean_rgb": [
+          148.97,
+          152.89,
+          144.18
+        ],
+        "aspect_ratio": 1.5894
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__04.jpg",
+      "features": {
+        "hash": "0111000100110001011000010110000111100001011001110110001111011001",
+        "mean_rgb": [
+          174.52,
+          180.32,
+          176.5
+        ],
+        "aspect_ratio": 0.69616
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__05.jpg",
+      "features": {
+        "hash": "1100111001101110100010010001110101011110100111110001111000001100",
+        "mean_rgb": [
+          112.8,
+          117.03,
+          102.4
+        ],
+        "aspect_ratio": 1.52623
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__06.jpg",
+      "features": {
+        "hash": "0110011001010000110010111010111100011110001100110110001001000100",
+        "mean_rgb": [
+          94.72,
+          99.19,
+          92.85
+        ],
+        "aspect_ratio": 1.75824
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__07.jpg",
+      "features": {
+        "hash": "1110100011101000111000101100100011111000100001011110000101101101",
+        "mean_rgb": [
+          111.19,
+          109.64,
+          94.07
+        ],
+        "aspect_ratio": 0.71032
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__08.png",
+      "features": {
+        "hash": "0110100100101001101011101100010011011000110111000011000010110111",
+        "mean_rgb": [
+          178.12,
+          117.75,
+          112.31
+        ],
+        "aspect_ratio": 1.19289
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__09.jpg",
+      "features": {
+        "hash": "0000000001101000011111001111100011111100111101001101100010000000",
+        "mean_rgb": [
+          183.08,
+          184.81,
+          177.36
+        ],
+        "aspect_ratio": 1.19552
+      }
+    },
+    {
+      "label": "construction equipment",
+      "file": "images/industrial_machinery/construction_equipment__10.jpg",
+      "features": {
+        "hash": "0001111100011101111110111100110111001111010100101100000100000111",
+        "mean_rgb": [
+          113.41,
+          121.12,
+          124.43
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__01.jpg",
+      "features": {
+        "hash": "1101100111001111110100110110011101110111011101110001001100011001",
+        "mean_rgb": [
+          83.76,
+          80.66,
+          80.91
+        ],
+        "aspect_ratio": 0.75
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__02.jpg",
+      "features": {
+        "hash": "0010100001101000000011000011010100001000010010000010010000011101",
+        "mean_rgb": [
+          215.01,
+          216.09,
+          210.86
+        ],
+        "aspect_ratio": 0.88561
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__03.jpg",
+      "features": {
+        "hash": "0110100001111000010100000111000001110000001100000011000100001111",
+        "mean_rgb": [
+          146.6,
+          136.43,
+          133.85
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__04.jpg",
+      "features": {
+        "hash": "0000110000011000100110001000110010001100100001000000000111000101",
+        "mean_rgb": [
+          135.51,
+          114.67,
+          87.18
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__05.jpg",
+      "features": {
+        "hash": "0001111100101100001001100001011011000010101000000100000011000010",
+        "mean_rgb": [
+          195.65,
+          200.31,
+          187.62
+        ],
+        "aspect_ratio": 0.83916
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__06.jpg",
+      "features": {
+        "hash": "0001111100101100011001001011011011000110101000001100000111000001",
+        "mean_rgb": [
+          185.44,
+          190.84,
+          177.27
+        ],
+        "aspect_ratio": 0.83117
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__07.jpg",
+      "features": {
+        "hash": "0001011001100000011000010110000101100001011100010011000100010100",
+        "mean_rgb": [
+          228.63,
+          221.11,
+          222.82
+        ],
+        "aspect_ratio": 0.66667
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__08.jpg",
+      "features": {
+        "hash": "1101110111011111110001111100010111011111010011100111111011100110",
+        "mean_rgb": [
+          111.83,
+          106.57,
+          91.72
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__09.jpg",
+      "features": {
+        "hash": "0100001101100011001101110010111101001111001001100011111110101101",
+        "mean_rgb": [
+          119.93,
+          117.49,
+          111.01
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "corroded metal",
+      "file": "images/industrial_machinery/corroded_metal__10.jpg",
+      "features": {
+        "hash": "0110011001100100010101000001011000111100000110111001111110011010",
+        "mean_rgb": [
+          56.89,
+          43.93,
+          35.52
+        ],
+        "aspect_ratio": 1.37733
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__01.jpg",
+      "features": {
+        "hash": "1100010111001000100010011100100011001100000011010110111101101111",
+        "mean_rgb": [
+          125.4,
+          126.56,
+          143.72
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__02.jpg",
+      "features": {
+        "hash": "0001111100100111001100111111000111000000011001000111000101100001",
+        "mean_rgb": [
+          155.87,
+          152.14,
+          147.69
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__03.jpg",
+      "features": {
+        "hash": "0100011101000111000011011000100111001000000000000000011101000111",
+        "mean_rgb": [
+          152.26,
+          147.88,
+          143.4
+        ],
+        "aspect_ratio": 1.39738
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__04.jpg",
+      "features": {
+        "hash": "1001011100100001100001110000011111100011011100000101000100000111",
+        "mean_rgb": [
+          137.91,
+          155.22,
+          148.8
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__05.jpg",
+      "features": {
+        "hash": "0000011100010111000101010101000000000001011000010001000001010011",
+        "mean_rgb": [
+          110.27,
+          122.67,
+          129.35
+        ],
+        "aspect_ratio": 1.34831
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__06.jpg",
+      "features": {
+        "hash": "1100010111001000100010011100100011001100000011010110111101101111",
+        "mean_rgb": [
+          125.4,
+          126.56,
+          143.72
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__07.gif",
+      "features": {
+        "hash": "1100011011000110111000001111100011011000110001011100011011001100",
+        "mean_rgb": [
+          213.15,
+          214.44,
+          219.0
+        ],
+        "aspect_ratio": 0.82278
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__08.jpg",
+      "features": {
+        "hash": "0011101100001111000011010000110100011101000011000000110101101010",
+        "mean_rgb": [
+          136.64,
+          118.59,
+          106.38
+        ],
+        "aspect_ratio": 0.75294
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__09.jpg",
+      "features": {
+        "hash": "1000101111001100010011101000111010001110100011101000101011010010",
+        "mean_rgb": [
+          123.51,
+          120.78,
+          105.8
+        ],
+        "aspect_ratio": 0.75
+      }
+    },
+    {
+      "label": "electrical equipment",
+      "file": "images/industrial_machinery/electrical_equipment__10.jpg",
+      "features": {
+        "hash": "0001010011100000011000001001100001010100100010011010110000110101",
+        "mean_rgb": [
+          138.04,
+          130.42,
+          126.77
+        ],
+        "aspect_ratio": 1.0984
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__01.jpg",
+      "features": {
+        "hash": "1000010010000100001011010111100010101000101001010011011100001111",
+        "mean_rgb": [
+          113.46,
+          130.3,
+          150.94
+        ],
+        "aspect_ratio": 1.90099
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__02.jpg",
+      "features": {
+        "hash": "0110000101100011101100001110000111000011100001111000011110000011",
+        "mean_rgb": [
+          122.03,
+          122.29,
+          108.57
+        ],
+        "aspect_ratio": 1.39942
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__03.png",
+      "features": {
+        "hash": "0010111101010111011101110000011110001000101000100011001000111011",
+        "mean_rgb": [
+          136.03,
+          132.34,
+          125.7
+        ],
+        "aspect_ratio": 1.77778
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__04.jpg",
+      "features": {
+        "hash": "0000100001111010101110110011100000010000010110000100100010001100",
+        "mean_rgb": [
+          87.41,
+          72.3,
+          76.39
+        ],
+        "aspect_ratio": 1.45234
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__05.jpg",
+      "features": {
+        "hash": "1000001110000011101001111101111010101110000110000001001000111000",
+        "mean_rgb": [
+          105.55,
+          90.08,
+          82.15
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__06.jpg",
+      "features": {
+        "hash": "0100000000001100010001101100011010000100000101100011101111001101",
+        "mean_rgb": [
+          93.24,
+          102.98,
+          121.78
+        ],
+        "aspect_ratio": 0.75
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__07.jpg",
+      "features": {
+        "hash": "1100001110011111111110000110110101111111001110001011100101111111",
+        "mean_rgb": [
+          61.0,
+          92.48,
+          109.95
+        ],
+        "aspect_ratio": 0.75
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__08.jpg",
+      "features": {
+        "hash": "1100001111001001011010010110100101101000110110001101100100011011",
+        "mean_rgb": [
+          144.36,
+          141.97,
+          136.09
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__09.jpg",
+      "features": {
+        "hash": "0100011001001101001101000011010001110101101111110001011100000111",
+        "mean_rgb": [
+          85.02,
+          89.49,
+          81.83
+        ],
+        "aspect_ratio": 0.66667
+      }
+    },
+    {
+      "label": "forklift operations",
+      "file": "images/industrial_machinery/forklift_operations__10.jpg",
+      "features": {
+        "hash": "0010011100100111001011001010110110101011101100110110001111100001",
+        "mean_rgb": [
+          111.41,
+          102.02,
+          92.16
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__01.jpg",
+      "features": {
+        "hash": "0000111100011111000111100011111001111110011110100011111000110111",
+        "mean_rgb": [
+          127.08,
+          138.15,
+          135.52
+        ],
+        "aspect_ratio": 1.48837
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__02.jpg",
+      "features": {
+        "hash": "0000111100010111110001101100111001001010100111101001111000001111",
+        "mean_rgb": [
+          182.14,
+          170.5,
+          160.72
+        ],
+        "aspect_ratio": 1.35593
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__03.jpg",
+      "features": {
+        "hash": "0000110111001001010000011010010100100100101110101010001001100011",
+        "mean_rgb": [
+          160.57,
+          152.65,
+          152.77
+        ],
+        "aspect_ratio": 1.75182
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__04.jpg",
+      "features": {
+        "hash": "1101100111111001111100111110111111101011010011001100010110001110",
+        "mean_rgb": [
+          64.59,
+          58.74,
+          41.52
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__05.jpg",
+      "features": {
+        "hash": "0001101100000111011110000011100000111011001111110001000100001111",
+        "mean_rgb": [
+          142.69,
+          143.46,
+          144.9
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__06.png",
+      "features": {
+        "hash": "0010010001100000010001000001010001010110011101000000010000000100",
+        "mean_rgb": [
+          111.69,
+          111.27,
+          112.08
+        ],
+        "aspect_ratio": 2.16216
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__07.jpg",
+      "features": {
+        "hash": "0011011100011111011011111100111101000111110001110000111101111100",
+        "mean_rgb": [
+          103.9,
+          119.09,
+          135.64
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__08.jpg",
+      "features": {
+        "hash": "0111000101111100011111010111110101111000011110010011110100101100",
+        "mean_rgb": [
+          115.6,
+          118.84,
+          119.87
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__09.jpg",
+      "features": {
+        "hash": "0100011010011100001010010010010011000110110001100010111100011101",
+        "mean_rgb": [
+          119.74,
+          117.1,
+          73.21
+        ],
+        "aspect_ratio": 0.66574
+      }
+    },
+    {
+      "label": "industrial machinery",
+      "file": "images/industrial_machinery/industrial_machinery__10.jpg",
+      "features": {
+        "hash": "1111100111110000100111001010101001101010001110100110000110110101",
+        "mean_rgb": [
+          117.92,
+          113.46,
+          96.89
+        ],
+        "aspect_ratio": 0.6639
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__01.jpg",
+      "features": {
+        "hash": "0110000010100110101001101011011010110000101101101010101000000010",
+        "mean_rgb": [
+          241.93,
+          241.93,
+          241.93
+        ],
+        "aspect_ratio": 1.38354
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__02.jpg",
+      "features": {
+        "hash": "0111100111011001000111010010110000101110000100111001000100111000",
+        "mean_rgb": [
+          101.91,
+          131.29,
+          100.53
+        ],
+        "aspect_ratio": 0.73529
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__03.jpg",
+      "features": {
+        "hash": "1001011100101111000010110000011100000001001000110000001110100010",
+        "mean_rgb": [
+          120.38,
+          108.5,
+          118.69
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__04.jpg",
+      "features": {
+        "hash": "1010010011001101011000010110101100101011000011010101110010001011",
+        "mean_rgb": [
+          101.24,
+          88.16,
+          64.18
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__05.jpg",
+      "features": {
+        "hash": "1110111110110011100110011001110110011101110110111111001111000100",
+        "mean_rgb": [
+          91.35,
+          91.35,
+          91.35
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__06.jpg",
+      "features": {
+        "hash": "0000011011000110100001101000110000001100110001001100111011001100",
+        "mean_rgb": [
+          115.44,
+          114.18,
+          90.71
+        ],
+        "aspect_ratio": 2.82353
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__07.jpg",
+      "features": {
+        "hash": "0001100101111001111010011010100100101101000111011111110100111111",
+        "mean_rgb": [
+          139.46,
+          137.33,
+          115.39
+        ],
+        "aspect_ratio": 1.97531
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__08.jpg",
+      "features": {
+        "hash": "1111001101101011000010110000000110110010000011100001100100110011",
+        "mean_rgb": [
+          141.93,
+          139.21,
+          120.41
+        ],
+        "aspect_ratio": 1.54341
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__09.jpg",
+      "features": {
+        "hash": "0000110110001100000111000011100000011100000010001111101001111110",
+        "mean_rgb": [
+          126.9,
+          127.75,
+          102.67
+        ],
+        "aspect_ratio": 1.56352
+      }
+    },
+    {
+      "label": "mechanical gears",
+      "file": "images/industrial_machinery/mechanical_gears__10.jpg",
+      "features": {
+        "hash": "1000100110000001100100011000000111101000111010001100100101111001",
+        "mean_rgb": [
+          158.13,
+          157.85,
+          128.04
+        ],
+        "aspect_ratio": 3.49091
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__01.jpg",
+      "features": {
+        "hash": "0000001100101100000001010100010101100011100111110001111000010001",
+        "mean_rgb": [
+          165.61,
+          122.9,
+          98.53
+        ],
+        "aspect_ratio": 1.62162
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__02.jpg",
+      "features": {
+        "hash": "1111111111111111111000111000111100000111110110001000010000000000",
+        "mean_rgb": [
+          160.02,
+          113.6,
+          89.88
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__03.jpg",
+      "features": {
+        "hash": "1000110001001111111101110011001110111011101101110111111101101100",
+        "mean_rgb": [
+          78.7,
+          68.55,
+          50.05
+        ],
+        "aspect_ratio": 1.68421
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__04.jpg",
+      "features": {
+        "hash": "1101111111111100111100100001101011111010100000011111111111000010",
+        "mean_rgb": [
+          146.96,
+          102.16,
+          78.55
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__05.jpg",
+      "features": {
+        "hash": "1100111111001001110100011101100110001001100010011001100110010001",
+        "mean_rgb": [
+          129.99,
+          145.8,
+          148.15
+        ],
+        "aspect_ratio": 0.66528
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__06.jpg",
+      "features": {
+        "hash": "1111110011101100000110010001111001110000000000101011000111111101",
+        "mean_rgb": [
+          152.87,
+          109.62,
+          86.97
+        ],
+        "aspect_ratio": 1.57119
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__07.jpg",
+      "features": {
+        "hash": "0000110000001100010110000111000000111100001111000001100000001100",
+        "mean_rgb": [
+          136.11,
+          139.63,
+          139.54
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__08.jpg",
+      "features": {
+        "hash": "1001010111010101110101011110110011110100110001001111010010010101",
+        "mean_rgb": [
+          122.07,
+          101.82,
+          85.98
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__09.jpg",
+      "features": {
+        "hash": "0001011010010110100110111000100001000110010011100010001000000110",
+        "mean_rgb": [
+          126.77,
+          127.67,
+          124.73
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "metal pipework",
+      "file": "images/industrial_machinery/metal_pipework__10.jpg",
+      "features": {
+        "hash": "0010111100100111011100110110110011100100111001010110101001111100",
+        "mean_rgb": [
+          130.85,
+          137.61,
+          129.63
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__01.jpg",
+      "features": {
+        "hash": "1011110011101101101001111011000110011001100111011001111100011111",
+        "mean_rgb": [
+          39.77,
+          56.89,
+          92.84
+        ],
+        "aspect_ratio": 1.50235
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__02.jpg",
+      "features": {
+        "hash": "0000011101001111010010111110100110101000101010001001100001010000",
+        "mean_rgb": [
+          158.14,
+          161.42,
+          160.42
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__03.jpg",
+      "features": {
+        "hash": "1100010111000111000011110110111111100111101110111001111011001010",
+        "mean_rgb": [
+          73.63,
+          64.64,
+          65.39
+        ],
+        "aspect_ratio": 1.49766
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__04.jpg",
+      "features": {
+        "hash": "1001000100001111010001100000110100001101011000110111101110001011",
+        "mean_rgb": [
+          100.45,
+          101.04,
+          95.36
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__05.jpg",
+      "features": {
+        "hash": "0110001011100001111000001111010011111000110100001111100000110001",
+        "mean_rgb": [
+          167.14,
+          163.9,
+          158.75
+        ],
+        "aspect_ratio": 1.0
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__06.jpg",
+      "features": {
+        "hash": "0000110001111100111100001111100011100000111001001100100111100000",
+        "mean_rgb": [
+          197.48,
+          193.15,
+          180.55
+        ],
+        "aspect_ratio": 1.36364
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__07.jpg",
+      "features": {
+        "hash": "1111000110001101100110011110100111101001111010010110010011010100",
+        "mean_rgb": [
+          136.64,
+          150.88,
+          153.17
+        ],
+        "aspect_ratio": 1.36364
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__08.jpg",
+      "features": {
+        "hash": "0111010010110110001110100011001111100011110100101100011011000100",
+        "mean_rgb": [
+          153.3,
+          143.14,
+          144.59
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__09.jpg",
+      "features": {
+        "hash": "0011000111110000111101101101011011110110111011001100110010000100",
+        "mean_rgb": [
+          178.34,
+          169.4,
+          162.41
+        ],
+        "aspect_ratio": 0.88725
+      }
+    },
+    {
+      "label": "safety helmet",
+      "file": "images/industrial_machinery/safety_helmet__10.jpg",
+      "features": {
+        "hash": "1000111110001011100101100001010111001101010101001010011110110110",
+        "mean_rgb": [
+          96.91,
+          93.12,
+          84.41
+        ],
+        "aspect_ratio": 1.5
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__01.jpg",
+      "features": {
+        "hash": "0001000001101000010100000111000001110000001100010011000000110000",
+        "mean_rgb": [
+          141.78,
+          125.46,
+          125.64
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__02.jpg",
+      "features": {
+        "hash": "1100000011000000000001000010000110100000101100001010101010100000",
+        "mean_rgb": [
+          115.62,
+          102.47,
+          96.79
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__03.jpg",
+      "features": {
+        "hash": "0001110001111110111001111000111011101111111011110110111111100110",
+        "mean_rgb": [
+          151.82,
+          138.43,
+          132.91
+        ],
+        "aspect_ratio": 0.66667
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__04.jpg",
+      "features": {
+        "hash": "1111010001000100001001000010010000000100001101001111010001100000",
+        "mean_rgb": [
+          186.31,
+          185.67,
+          191.07
+        ],
+        "aspect_ratio": 1.11633
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__05.jpg",
+      "features": {
+        "hash": "0100000010001000101000000010000101100010011000000110000001100000",
+        "mean_rgb": [
+          116.94,
+          122.2,
+          143.66
+        ],
+        "aspect_ratio": 1.76796
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__06.jpg",
+      "features": {
+        "hash": "1010010010100010000000001010000001100001010000010100000100011001",
+        "mean_rgb": [
+          151.46,
+          130.47,
+          116.93
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__07.jpg",
+      "features": {
+        "hash": "0110110100010100000101100001111010111110011011111001111110000110",
+        "mean_rgb": [
+          89.82,
+          113.75,
+          139.74
+        ],
+        "aspect_ratio": 2.22222
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__08.jpg",
+      "features": {
+        "hash": "0101100110101100000111000001110100010110010100000010101010011110",
+        "mean_rgb": [
+          155.55,
+          70.49,
+          17.08
+        ],
+        "aspect_ratio": 1.50235
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__09.jpg",
+      "features": {
+        "hash": "0001011011000110110001011000110100010011000001110111001101011100",
+        "mean_rgb": [
+          106.69,
+          115.65,
+          129.88
+        ],
+        "aspect_ratio": 1.33333
+      }
+    },
+    {
+      "label": "warehouse storage",
+      "file": "images/industrial_machinery/warehouse_storage__10.jpg",
+      "features": {
+        "hash": "0110111010110011100001111001011000010011000100110011001111010111",
+        "mean_rgb": [
+          132.12,
+          111.61,
+          98.35
+        ],
+        "aspect_ratio": 1.28342
+      }
+    }
+  ]
+}
